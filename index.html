@@ -1,0 +1,732 @@
+<!-- Rayhanul Islam Birthday Surprise (Premium Combined) | Blogger e Page > HTML view e puro code paste koro. -->
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&display=swap" rel="stylesheet">
+<style>
+#rayhan-birthday, #rayhan-birthday  * { box-sizing:border-box; }
+#rayhan-birthday  {
+  --rb-gold:#d9b66b; --rb-gold-bright:#ffe7a3; --rb-gold-deep:#8d6428; --rb-cream:#fff7e6; --rb-muted:#c9bea9;
+  position:relative; isolation:isolate; width:min(100%,1120px); min-height:720px; margin:18px auto;
+  padding:clamp(18px,4vw,48px); overflow:hidden; border:1px solid rgba(224,190,115,.42); border-radius:26px;
+  color:var(--rb-cream); text-align:center; font-family:Georgia,'Times New Roman',serif;
+  background:
+    radial-gradient(ellipse at 50% -8%,rgba(209,165,75,.23),transparent 42%),
+    radial-gradient(ellipse at 4% 52%,rgba(142,103,39,.13),transparent 30%),
+    radial-gradient(ellipse at 96% 75%,rgba(142,103,39,.12),transparent 30%),
+    linear-gradient(145deg,#080808 0%,#17150f 48%,#080808 100%);
+  box-shadow:0 28px 90px rgba(0,0,0,.48),inset 0 0 70px rgba(220,181,94,.045);
+}
+#rayhan-birthday:before, #rayhan-birthday:after { content:''; position:absolute; inset:12px; z-index:-1; pointer-events:none; border:1px solid rgba(224,190,115,.24); border-radius:18px; }
+#rayhan-birthday:after { inset:20px; border-color:rgba(224,190,115,.10); border-radius:13px; }
+#rayhan-birthday  .rb-atmosphere { position:absolute; inset:0; z-index:-2; overflow:hidden; pointer-events:none; }
+#rayhan-birthday  .rb-orb { position:absolute; width:260px; height:260px; border-radius:50%; filter:blur(56px); opacity:.13; background:#c9973e; animation:rb-orb-drift 12s ease-in-out infinite alternate; }
+#rayhan-birthday  .rb-orb.one { top:8%; left:-130px; }
+#rayhan-birthday  .rb-orb.two { right:-150px; bottom:4%; width:320px; height:320px; animation-delay:-5s; }
+#rayhan-birthday  .rb-starfield { position:absolute; inset:0; opacity:.58; background-image:
+  radial-gradient(1.5px 1.5px at 12% 18%,#ffe7a3 45%,transparent 65%),
+  radial-gradient(2px 2px at 83% 16%,#ffe7a3 45%,transparent 65%),
+  radial-gradient(1px 1px at 72% 61%,#fff 45%,transparent 65%),
+  radial-gradient(1.5px 1.5px at 20% 78%,#e9c77e 45%,transparent 65%),
+  radial-gradient(1px 1px at 53% 35%,#fff1cc 45%,transparent 65%),
+  radial-gradient(1px 1px at 92% 83%,#fff1cc 45%,transparent 65%);
+  background-size:280px 250px; animation:rb-twinkle 5s ease-in-out infinite alternate; }
+#rayhan-birthday  .rb-pattern { position:absolute; inset:0; z-index:-1; pointer-events:none; opacity:.9; background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80' viewBox='0 0 80 80'%3E%3Cg fill='none' stroke='%23d9b66b' stroke-opacity='.09' stroke-width='1'%3E%3Crect x='20' y='20' width='40' height='40'/%3E%3Crect x='20' y='20' width='40' height='40' transform='rotate(45 40 40)'/%3E%3Ccircle cx='40' cy='40' r='9'/%3E%3C/g%3E%3C/svg%3E"); -webkit-mask-image:radial-gradient(ellipse at 50% 40%,#000 0%,transparent 74%); mask-image:radial-gradient(ellipse at 50% 40%,#000 0%,transparent 74%); }
+#rayhan-birthday  .rb-corner { position:absolute; width:110px; height:110px; opacity:.48; pointer-events:none; }
+#rayhan-birthday  .rb-corner:before, #rayhan-birthday  .rb-corner:after { content:''; position:absolute; background:linear-gradient(90deg,transparent,#d6ad5c,transparent); height:1px; width:100%; top:18px; left:0; transform:rotate(45deg); }
+#rayhan-birthday  .rb-corner:after { transform:rotate(-45deg); }
+#rayhan-birthday  .rb-corner.lt { top:18px; left:18px; } #rayhan-birthday  .rb-corner.rt { top:18px; right:18px; transform:rotate(90deg); }
+#rayhan-birthday  .rb-corner.lb { bottom:18px; left:18px; transform:rotate(-90deg); } #rayhan-birthday  .rb-corner.rb { bottom:18px; right:18px; transform:rotate(180deg); }
+#rayhan-birthday  .rb-cv { position:absolute; left:0; top:0; z-index:12; pointer-events:none; }
+#rayhan-birthday  h1, #rayhan-birthday  h2, #rayhan-birthday  h3, #rayhan-birthday  p { margin-top:0; }
+#rayhan-birthday  .rb-hidden { display:none !important; }
+#rayhan-birthday  .rb-kicker { color:var(--rb-gold); font:700 10px/1.5 Arial,sans-serif; letter-spacing:.34em; text-transform:uppercase; }
+#rayhan-birthday  .rb-ornament { display:flex; align-items:center; gap:14px; width:min(340px,76%); margin:0 auto 23px; color:var(--rb-gold); opacity:.9; }
+#rayhan-birthday  .rb-ornament:before, #rayhan-birthday  .rb-ornament:after { content:''; height:1px; flex:1; background:linear-gradient(90deg,transparent,var(--rb-gold)); }
+#rayhan-birthday  .rb-ornament:after { transform:scaleX(-1); }
+#rayhan-birthday  .rb-ornament span { font-size:18px; text-shadow:0 0 16px rgba(255,220,145,.7); }
+
+/* hero */
+#rayhan-birthday  .rb-hero { position:relative; padding:clamp(38px,7vw,82px) 8px clamp(32px,5vw,55px); animation:rb-hero-enter 1.2s cubic-bezier(.2,.8,.2,1) both; }
+#rayhan-birthday  .rb-crown { display:block; width:84px; height:68px; margin:0 auto 22px; color:var(--rb-gold-bright); filter:drop-shadow(0 0 13px rgba(226,185,94,.45)); animation:rb-crown-float 4s ease-in-out infinite; }
+#rayhan-birthday  .rb-title { margin:12px 0 10px; color:var(--rb-gold-bright); font-size:clamp(38px,7.3vw,76px); line-height:1.02; letter-spacing:-.035em; text-shadow:0 0 18px rgba(233,195,112,.25),0 0 48px rgba(192,140,48,.18); }
+#rayhan-birthday  .rb-name { margin:0 auto 19px; color:#fffaf0; font-size:clamp(26px,5vw,45px); line-height:1.18; font-weight:600; text-shadow:0 4px 25px rgba(255,228,169,.13); }
+#rayhan-birthday  .rb-intro { max-width:590px; margin:0 auto 31px; color:#d8cfbd; font:14px/1.9 Arial,sans-serif; }
+#rayhan-birthday  .rb-hero.rb-exit { animation:rb-hero-exit .5s ease forwards; pointer-events:none; }
+
+/* buttons */
+#rayhan-birthday  .rb-button {
+  position:relative; display:inline-flex; align-items:center; justify-content:center; gap:11px; min-height:52px; padding:14px 27px; overflow:hidden;
+  border:1px solid rgba(255,239,190,.8); border-radius:999px; color:#1a1409; background:linear-gradient(115deg,#fff0ba 0%,#d9b365 40%,#f4d995 70%,#b98635 100%);
+  box-shadow:0 9px 28px rgba(190,142,53,.2),inset 0 1px 0 rgba(255,255,255,.8); cursor:pointer; font:700 13px/1.2 Arial,sans-serif; letter-spacing:.06em; text-transform:uppercase;
+  transition:transform .25s ease,box-shadow .25s ease,filter .25s ease;
+}
+#rayhan-birthday  .rb-button:before { content:''; position:absolute; top:-80%; left:-42%; width:32%; height:260%; transform:rotate(24deg); background:rgba(255,255,255,.48); filter:blur(5px); transition:left .65s ease; }
+#rayhan-birthday  .rb-button:hover { transform:translateY(-3px); box-shadow:0 14px 35px rgba(190,142,53,.34),inset 0 1px 0 rgba(255,255,255,.8); filter:saturate(1.08); }
+#rayhan-birthday  .rb-button:hover:before { left:120%; }
+#rayhan-birthday  .rb-button:active { transform:translateY(0) scale(.98); }
+#rayhan-birthday  .rb-button:focus-visible, #rayhan-birthday  .rb-gift:focus-visible { outline:3px solid #fff; outline-offset:5px; }
+#rayhan-birthday  .rb-button:disabled { opacity:.55; cursor:default; transform:none; filter:none; }
+#rayhan-birthday .rb-button-sparkle { display:inline-block; font-size:18px; line-height:1; text-shadow:0 0 10px rgba(255,255,255,.55); }
+#rayhan-birthday  .rb-ghost { color:#f2d894; background:rgba(255,255,255,.04); border:1px solid rgba(231,196,120,.55); box-shadow:none; }
+#rayhan-birthday  .rb-ghost:before { display:none; }
+#rayhan-birthday  .rb-ghost:hover { background:rgba(217,182,107,.14); box-shadow:none; }
+
+/* surprise container */
+#rayhan-birthday  .rb-surprise { max-width:790px; margin:0 auto; padding:23px 4px 12px; animation:rb-scene-enter .9s cubic-bezier(.18,.72,.2,1) both; }
+#rayhan-birthday  .rb-mini-title { margin:2px 0 9px; color:var(--rb-gold-bright); font-size:clamp(25px,4.5vw,37px); line-height:1.15; text-shadow:0 0 24px rgba(217,182,107,.18); }
+#rayhan-birthday  .rb-subtitle { max-width:590px; margin:0 auto 20px; color:#d0c6b4; font:13px/1.8 Arial,sans-serif; }
+#rayhan-birthday  .rb-progress { display:flex; align-items:center; justify-content:center; gap:0; max-width:520px; margin:0 auto 32px; padding:0; list-style:none; }
+#rayhan-birthday  .rb-progress li { display:flex; flex:1; align-items:center; gap:8px; margin:0; color:#847b6b; font:10px/1.3 Arial,sans-serif; letter-spacing:.12em; text-transform:uppercase; }
+#rayhan-birthday  .rb-progress li:not(:last-child):after { content:''; height:1px; flex:1; margin:0 9px; background:rgba(218,183,108,.2); }
+#rayhan-birthday  .rb-progress .rb-step-dot { display:grid; flex:0 0 25px; width:25px; height:25px; place-items:center; border:1px solid rgba(217,182,107,.3); border-radius:50%; color:#93856d; background:#15120d; font-size:10px; }
+#rayhan-birthday  .rb-progress li.active { color:#f2d894; }
+#rayhan-birthday  .rb-progress li.active .rb-step-dot { color:#191208; border-color:#f3d78e; background:linear-gradient(135deg,#fff0b8,#c39340); box-shadow:0 0 17px rgba(231,190,102,.28); }
+#rayhan-birthday  .rb-progress li.done { color:#c7ab6a; }
+#rayhan-birthday  .rb-progress li.done .rb-step-dot { color:#f7df9e; border-color:#b88b3e; background:#362712; }
+#rayhan-birthday  .rb-stage { animation:rb-stage-reveal .9s cubic-bezier(.18,.72,.2,1) both; }
+#rayhan-birthday  .rb-stage-label { display:inline-block; margin:0 auto 12px; padding:7px 13px; border:1px solid rgba(221,185,107,.23); border-radius:999px; color:#ddc381; background:rgba(206,162,73,.07); font:700 9px/1 Arial,sans-serif; letter-spacing:.22em; text-transform:uppercase; }
+#rayhan-birthday  .rb-copy { max-width:580px; margin:0 auto 17px; color:#cfc5b4; font:13px/1.85 Arial,sans-serif; }
+
+/* STEP 1: 3D gift (crimson + gold) */
+#rayhan-birthday  .rb-gift-scene { display:block; margin:6px auto 4px; }
+#rayhan-birthday  .rb-gift { display:block; position:relative; margin:0 auto; padding:0; border:0; background:none; cursor:pointer; color:inherit; -webkit-tap-highlight-color:transparent; }
+#rayhan-birthday  .g3 { position:relative; display:block; width:260px; height:250px; }
+#rayhan-birthday  .g3 span { display:block; }
+#rayhan-birthday  .g3-glow { position:absolute; left:50%; top:54%; width:330px; height:330px; margin:-165px 0 0 -165px; border-radius:50%; background:radial-gradient(circle,rgba(255,207,105,.22),rgba(185,130,37,.06) 45%,transparent 68%); animation:rb-aura-pulse 3.2s ease-in-out infinite; }
+#rayhan-birthday  .g3-halo { position:absolute; left:50%; top:54%; width:232px; height:232px; margin:-116px 0 0 -116px; border-radius:50%; background:conic-gradient(rgba(246,226,168,0),#f6e2a8,rgba(224,184,98,0) 30%,#e0b862 55%,rgba(246,226,168,0) 74%,#f6e2a8 90%,rgba(246,226,168,0)); -webkit-mask:radial-gradient(farthest-side,transparent calc(100% - 3px),#000 calc(100% - 2px)); mask:radial-gradient(farthest-side,transparent calc(100% - 3px),#000 calc(100% - 2px)); filter:drop-shadow(0 0 7px rgba(246,226,168,.55)); opacity:.8; animation:rb-spin 9s linear infinite; transition:opacity .8s,filter .8s; }
+#rayhan-birthday  .g3-halo2 { width:200px; height:200px; margin:-100px 0 0 -100px; opacity:.4; animation-duration:15s; animation-direction:reverse; }
+#rayhan-birthday  .rb-gift.opened .g3-halo { opacity:1; filter:drop-shadow(0 0 14px rgba(255,230,150,.95)); }
+#rayhan-birthday  .g3-shadow { position:absolute; left:50%; bottom:6px; width:150px; height:20px; margin-left:-75px; border-radius:50%; background:radial-gradient(ellipse,rgba(0,0,0,.65),rgba(0,0,0,0) 70%); animation:rb-shadow 4.2s ease-in-out infinite; }
+#rayhan-birthday  .g3-float { position:absolute; left:0; top:0; width:100%; height:100%; perspective:900px; animation:rb-float 4.2s ease-in-out infinite; }
+#rayhan-birthday  .g3-cube { position:absolute; left:50%; top:44%; width:0; height:0; transform-style:preserve-3d; animation:rb-rot 16s linear infinite; }
+#rayhan-birthday  .g3-body, #rayhan-birthday  .g3-lid { position:absolute; left:0; top:0; width:0; height:0; transform-style:preserve-3d; }
+#rayhan-birthday  .gf { position:absolute; display:block; }
+#rayhan-birthday  .gb { left:-60px; top:0; width:120px; height:84px; box-shadow:inset 0 0 0 1px rgba(244,217,149,.38); }
+#rayhan-birthday  .gb.a { transform:translateZ(60px); background:linear-gradient(180deg,#b3332a,#6b1714); }
+#rayhan-birthday  .gb.b { transform:rotateY(90deg) translateZ(60px); background:linear-gradient(180deg,#8e1f1b,#4a0f0e); }
+#rayhan-birthday  .gb.c { transform:rotateY(180deg) translateZ(60px); background:linear-gradient(180deg,#b3332a,#6b1714); }
+#rayhan-birthday  .gb.d { transform:rotateY(-90deg) translateZ(60px); background:linear-gradient(180deg,#8e1f1b,#4a0f0e); }
+#rayhan-birthday  .gb.e { left:-60px; top:-60px; width:120px; height:120px; transform:translateY(5px) rotateX(90deg); background:radial-gradient(circle,#fff6cf 0,#f0c969 40%,#7b5c1f 100%); }
+#rayhan-birthday  .gl { left:-66px; top:-30px; width:132px; height:30px; box-shadow:inset 0 0 0 1px rgba(244,217,149,.45),inset 0 -2px 0 rgba(224,184,98,.6); }
+#rayhan-birthday  .gl.a { transform:translateZ(66px); background:linear-gradient(180deg,#d4513f,#942019); }
+#rayhan-birthday  .gl.b { transform:rotateY(90deg) translateZ(66px); background:linear-gradient(180deg,#b23a2d,#6e1815); }
+#rayhan-birthday  .gl.c { transform:rotateY(180deg) translateZ(66px); background:linear-gradient(180deg,#d4513f,#942019); }
+#rayhan-birthday  .gl.d { transform:rotateY(-90deg) translateZ(66px); background:linear-gradient(180deg,#b23a2d,#6e1815); }
+#rayhan-birthday  .gl.e { left:-66px; top:-66px; width:132px; height:132px; transform:translateY(-30px) rotateX(90deg); transform-style:preserve-3d; background:linear-gradient(135deg,#e0604b,#9a2119); box-shadow:inset 0 0 0 1px rgba(244,217,149,.5); }
+#rayhan-birthday  .rbn:after { content:''; position:absolute; top:0; bottom:0; left:50%; width:20px; margin-left:-10px; background:linear-gradient(90deg,#9b6a24,#ffe6a0 35%,#bd8b35 70%,#f6d68b); }
+#rayhan-birthday  .gl.e:before { content:''; position:absolute; left:0; right:0; top:50%; height:20px; margin-top:-10px; background:linear-gradient(180deg,#9b6a24,#ffe6a0 40%,#bd8b35 75%,#f6d68b); }
+#rayhan-birthday  .gl.e:after { content:''; position:absolute; top:0; bottom:0; left:50%; width:20px; margin-left:-10px; background:linear-gradient(90deg,#9b6a24,#ffe6a0 35%,#bd8b35 70%,#f6d68b); }
+#rayhan-birthday  .bw { position:absolute; left:50%; top:50%; width:46px; height:26px; margin:-13px 0 0 -23px; border:6px solid #f1d58a; border-radius:50%; box-shadow:0 0 0 1px #b98635,inset 0 0 0 1px #b98635; }
+#rayhan-birthday  .bw.l { transform:translateZ(9px) translate(-22px,-4px) rotate(-28deg); }
+#rayhan-birthday  .bw.r { transform:translateZ(9px) translate(22px,-4px) rotate(28deg); }
+#rayhan-birthday  .kn { position:absolute; left:50%; top:50%; width:20px; height:20px; margin:-10px 0 0 -10px; border-radius:50%; background:radial-gradient(circle at 35% 30%,#fff3c9,#c18a35 65%,#70441b); transform:translateZ(13px); }
+#rayhan-birthday  .g3-beam { position:absolute; left:50%; top:-10px; width:120px; height:130px; margin-left:-60px; background:linear-gradient(to top,rgba(255,236,170,.95),rgba(255,236,170,0)); -webkit-clip-path:polygon(22% 100%,78% 100%,100% 0,0 0); clip-path:polygon(22% 100%,78% 100%,100% 0,0 0); filter:blur(5px); mix-blend-mode:screen; opacity:0; transition:opacity .9s .2s; pointer-events:none; }
+#rayhan-birthday  .rb-gift.opened .g3-beam { opacity:1; }
+#rayhan-birthday  .g3-lid { transition:transform .5s; }
+#rayhan-birthday  .rb-gift.opened .g3-lid { transform:translate3d(70px,-220px,0) rotateZ(28deg) rotateX(40deg); visibility:hidden; transition:transform 1.25s cubic-bezier(.2,.9,.3,1),visibility 0s 1.25s; }
+#rayhan-birthday  .rb-gift-hint { margin:2px auto 0; color:#d8b96f; font:700 10px/1.5 Arial,sans-serif; letter-spacing:.22em; text-transform:uppercase; animation:rb-hint-glow 2s ease-in-out infinite; }
+#rayhan-birthday  .rb-gift-message { position:relative; max-width:570px; margin:19px auto 18px; padding:22px clamp(17px,4vw,30px); overflow:hidden; border:1px solid rgba(224,190,115,.34); border-radius:15px; color:#e9dfcb; background:linear-gradient(135deg,rgba(255,255,255,.07),rgba(209,163,73,.045)); box-shadow:0 16px 38px rgba(0,0,0,.2),inset 0 1px 0 rgba(255,255,255,.06); text-align:center; animation:rb-message-reveal .9s cubic-bezier(.2,.8,.2,1) both; }
+#rayhan-birthday .rb-gift-message-star { position:absolute; top:8px; right:14px; color:rgba(255,224,156,.88); font-size:21px; line-height:1; text-shadow:0 0 12px rgba(255,224,156,.6); pointer-events:none; }
+#rayhan-birthday  .rb-gift-message strong { display:block; margin-bottom:7px; color:var(--rb-gold-bright); font-size:20px; }
+#rayhan-birthday  .rb-gift-message p { margin:0; color:#d8cfbd; font:13px/1.85 Arial,sans-serif; }
+#rayhan-birthday  .rb-next-wrap { margin:20px auto 0; animation:rb-button-reveal .7s .2s both; }
+
+/* STEP 2: cake (burgundy + cream + gold) */
+#rayhan-birthday  .ck-w { width:280px; height:252px; margin:26px auto 14px; }
+#rayhan-birthday  .ck { position:relative; width:280px; height:250px; animation:rb-cake-arrive 1.1s cubic-bezier(.2,.8,.2,1) both; }
+#rayhan-birthday  .ck-glow { position:absolute; left:50%; top:-30px; width:380px; height:380px; margin-left:-190px; border-radius:50%; background:radial-gradient(circle at 50% 40%,rgba(255,175,70,.4),rgba(255,175,70,0) 62%); opacity:0; transition:opacity 1.2s; pointer-events:none; }
+#rayhan-birthday  .ck.lit .ck-glow { opacity:1; animation:rb-glow 1.6s ease-in-out infinite alternate; }
+#rayhan-birthday  .ck.blown .ck-glow { opacity:0; animation:none; }
+#rayhan-birthday  .ck-plate { position:absolute; left:0; right:0; bottom:0; height:28px; border-radius:50%; border:2px solid #d9b76e; background:radial-gradient(ellipse at 50% 30%,#5a4220,#17120b 72%); box-shadow:0 12px 22px rgba(0,0,0,.55),0 0 24px rgba(218,174,82,.12); }
+#rayhan-birthday  .ck-b { position:absolute; left:28px; width:224px; bottom:14px; height:76px; border-radius:12px 12px 18px 18px/12px 12px 22px 22px; background:linear-gradient(90deg,#54201b,#8e3428 23%,#b64d37 50%,#7b251e 78%,#4d1714); box-shadow:inset 0 0 0 1px rgba(244,217,149,.45); }
+#rayhan-birthday  .ck-t { position:absolute; left:70px; width:140px; bottom:86px; height:62px; border-radius:10px 10px 16px 16px; background:linear-gradient(90deg,#6c271e,#b34b36 48%,#652119); box-shadow:inset 0 0 0 1px rgba(244,217,149,.45); }
+#rayhan-birthday  .ck-b:before, #rayhan-birthday  .ck-t:before { content:''; position:absolute; left:0; right:0; top:-11px; height:22px; border-radius:50%; background:linear-gradient(180deg,#fffaf0,#ecddb9); }
+#rayhan-birthday  .ck-drip { position:absolute; left:0; right:0; top:0; height:26px; border-radius:12px 12px 0 0; background:radial-gradient(circle 8px at 11px 15px,#f7f1df 98%,transparent) 0 0/22px 100% repeat-x,linear-gradient(#f7f1df,#f7f1df) 0 0/100% 11px no-repeat; }
+#rayhan-birthday  .ck-pearls { position:absolute; left:0; right:0; bottom:8px; height:10px; background:radial-gradient(circle 4px at 8px 5px,#ffdfa0 90%,transparent) 0 0/16px 100% repeat-x; }
+#rayhan-birthday  .ck-t .ck-pearls { bottom:20px; }
+#rayhan-birthday  .ck-t:after { content:''; position:absolute; left:0; right:0; bottom:9px; height:5px; background:linear-gradient(180deg,#b98635,#fff0ba 50%,#b98635); }
+#rayhan-birthday  .brr { position:absolute; width:14px; height:14px; border-radius:50%; background:radial-gradient(circle at 35% 30%,#ff9aa4,#c4142f 70%,#7d0a1c); box-shadow:0 2px 3px rgba(0,0,0,.4); }
+#rayhan-birthday  .cd { position:absolute; bottom:146px; width:8px; height:40px; border-radius:3px; background:repeating-linear-gradient(-45deg,#fff1bd 0 6px,#d9b36a 6px 12px); box-shadow:0 2px 4px rgba(0,0,0,.35); }
+#rayhan-birthday  .cd.c2 { height:48px; }
+#rayhan-birthday  .cd:before { content:''; position:absolute; left:3px; top:-5px; width:2px; height:6px; background:#2a1a10; }
+#rayhan-birthday  .fl { position:absolute; left:50%; bottom:100%; width:16px; height:28px; margin:0 0 3px -8px; transform-origin:50% 100%; transform:scale(0); transition:transform .7s cubic-bezier(.3,1.6,.5,1); }
+#rayhan-birthday  .fl:before { content:''; position:absolute; left:-17px; top:-8px; width:50px; height:50px; border-radius:50%; background:radial-gradient(circle,rgba(255,176,60,.6),rgba(255,176,60,0) 66%); }
+#rayhan-birthday  .fl i { position:absolute; left:0; top:0; right:0; bottom:0; display:block; transform-origin:50% 100%; -webkit-clip-path:polygon(50% 0,84% 42%,100% 70%,86% 94%,50% 100%,14% 94%,0 70%,16% 42%); clip-path:polygon(50% 0,84% 42%,100% 70%,86% 94%,50% 100%,14% 94%,0 70%,16% 42%); background:radial-gradient(ellipse 42% 38% at 50% 74%,#fffbe6 0,#ffe59a 60%,rgba(255,210,90,0) 100%),radial-gradient(ellipse at 50% 72%,#ffb23a 0,#ff7a18 68%,#e8440a 100%); }
+#rayhan-birthday  .cd.lit .fl { transform:scale(1); }
+#rayhan-birthday  .cd.lit .fl i { animation:rb-flick .45s ease-in-out infinite alternate; }
+#rayhan-birthday  .cd.c1.lit .fl i { animation-delay:-.2s; } #rayhan-birthday  .cd.c3.lit .fl i { animation-delay:-.33s; }
+#rayhan-birthday  .cd.bend .fl { transform:rotate(34deg) scale(1,.7) translateX(4px); transition:transform .3s ease-in; }
+#rayhan-birthday  .cd.bend .fl i { animation-duration:.1s; }
+#rayhan-birthday  .cd.out .fl { transform:rotate(55deg) scale(.1); opacity:0; transition:transform .3s,opacity .3s; }
+#rayhan-birthday  .smk { position:absolute; left:50%; bottom:100%; width:14px; height:14px; margin-left:-7px; border-radius:50%; background:radial-gradient(circle,rgba(235,235,235,.65),rgba(235,235,235,0) 70%); filter:blur(2px); opacity:0; pointer-events:none; animation:rb-smoke 2.7s ease-out forwards; }
+#rayhan-birthday  .rb-wind { position:absolute; left:0; top:0; width:100%; height:100%; pointer-events:none; }
+#rayhan-birthday  .rb-wind i { position:absolute; left:-150px; display:block; height:2px; width:130px; border-radius:2px; background:linear-gradient(90deg,rgba(246,226,168,0),rgba(246,226,168,.8),rgba(246,226,168,0)); opacity:0; }
+#rayhan-birthday  .rb-wind i:nth-child(1) { top:26px; } #rayhan-birthday  .rb-wind i:nth-child(2) { top:40px; width:96px; } #rayhan-birthday  .rb-wind i:nth-child(3) { top:54px; width:150px; } #rayhan-birthday  .rb-wind i:nth-child(4) { top:68px; width:90px; } #rayhan-birthday  .rb-wind i:nth-child(5) { top:82px; width:120px; }
+#rayhan-birthday  .rb-wind.go i { animation:rb-wind 1.15s ease-in forwards; }
+#rayhan-birthday  .rb-wind.go i:nth-child(2) { animation-delay:.12s; } #rayhan-birthday  .rb-wind.go i:nth-child(3) { animation-delay:.24s; } #rayhan-birthday  .rb-wind.go i:nth-child(4) { animation-delay:.08s; } #rayhan-birthday  .rb-wind.go i:nth-child(5) { animation-delay:.3s; }
+#rayhan-birthday  .rb-wish-text { max-width:570px; margin:14px auto 0; padding:12px 16px; color:#f5d990; font:13px/1.8 Arial,sans-serif; animation:rb-message-reveal .7s both; }
+
+/* STEP 3: the card itself unfolds (the same image that gets downloaded) */
+#rayhan-birthday  .rb-lt { position:relative; width:100%; max-width:540px; margin:26px auto 6px; perspective:1700px; height:0; transition:height 1.1s cubic-bezier(.3,.7,.2,1); }
+#rayhan-birthday  .rb-lp { position:relative; overflow:hidden; visibility:hidden; transform-origin:50% 0; -webkit-backface-visibility:hidden; backface-visibility:hidden; background-repeat:no-repeat; background-color:#0d0b07; box-shadow:0 0 50px rgba(217,182,107,.18); }
+#rayhan-birthday  .rb-l1 { border-radius:14px 14px 0 0; }
+#rayhan-birthday  .rb-l3 { border-radius:0 0 14px 14px; }
+#rayhan-birthday  .rb-l2:before, #rayhan-birthday  .rb-l3:before { content:''; position:absolute; left:0; right:0; top:0; height:22px; background:linear-gradient(180deg,rgba(0,0,0,.4),rgba(0,0,0,0)); pointer-events:none; z-index:1; }
+#rayhan-birthday  .rb-lt.go .rb-l1 { visibility:visible; animation:rb-paper 1s cubic-bezier(.2,.8,.2,1) both; }
+#rayhan-birthday  .rb-l2.u, #rayhan-birthday  .rb-l3.u { animation:rb-unfold 1.15s cubic-bezier(.25,.7,.25,1) both; }
+#rayhan-birthday  .rb-shn { position:absolute; top:-20%; left:-60%; width:40%; height:140%; transform:rotate(18deg); background:linear-gradient(100deg,rgba(255,255,255,0),rgba(255,255,255,.5),rgba(255,255,255,0)); pointer-events:none; opacity:0; z-index:2; }
+#rayhan-birthday  .rb-lt.done .rb-shn { animation:rb-shine 1.7s ease-out both; }
+#rayhan-birthday  .rb-lt.done .rb-l2 .rb-shn { animation-delay:.22s; } #rayhan-birthday  .rb-lt.done .rb-l3 .rb-shn { animation-delay:.44s; }
+#rayhan-birthday  .rb-cardimg { display:block; width:100%; height:auto; border-radius:14px; box-shadow:0 0 50px rgba(217,182,107,.2),0 20px 50px rgba(0,0,0,.5); }
+#rayhan-birthday  .rb-actions { max-width:560px; margin:24px auto 0; animation:rb-message-reveal .9s both; }
+#rayhan-birthday  .rb-btnrow { display:flex; flex-wrap:wrap; justify-content:center; gap:12px; }
+#rayhan-birthday  .rb-endmark { margin:23px auto 0; color:#e3c477; font-size:23px; letter-spacing:.4em; animation:rb-hint-glow 2.5s infinite; }
+#rayhan-birthday  .rb-footer { margin:30px 0 2px; color:#a69a82; font:9px/1.7 Arial,sans-serif; letter-spacing:.23em; text-transform:uppercase; }
+#rayhan-birthday  .rb-replay { margin:13px auto 0; padding:8px 13px; border:1px solid rgba(220,185,109,.25); border-radius:999px; color:#cbb47f; background:rgba(255,255,255,.035); cursor:pointer; font:10px/1.2 Arial,sans-serif; letter-spacing:.12em; text-transform:uppercase; transition:background .2s,color .2s; }
+#rayhan-birthday  .rb-replay:hover { color:#fff1c8; background:rgba(218,180,101,.12); }
+
+@keyframes rb-twinkle { from{opacity:.28} to{opacity:.75} }
+@keyframes rb-orb-drift { from{transform:translate3d(0,-12px,0) scale(.92)} to{transform:translate3d(70px,35px,0) scale(1.12)} }
+@keyframes rb-hero-enter { from{opacity:0;transform:translateY(28px) scale(.985);filter:blur(5px)} to{opacity:1;transform:translateY(0) scale(1);filter:blur(0)} }
+@keyframes rb-hero-exit { to{opacity:0;transform:translateY(-24px) scale(.98);filter:blur(5px)} }
+@keyframes rb-crown-float { 0%,100%{transform:translateY(0) rotate(-2deg)} 50%{transform:translateY(-9px) rotate(2deg)} }
+@keyframes rb-scene-enter { from{opacity:0;transform:translateY(28px);filter:blur(6px)} to{opacity:1;transform:translateY(0);filter:blur(0)} }
+@keyframes rb-stage-reveal { from{opacity:0;transform:translateY(26px) scale(.985);filter:blur(4px)} to{opacity:1;transform:translateY(0) scale(1);filter:blur(0)} }
+@keyframes rb-aura-pulse { 0%,100%{transform:scale(.9);opacity:.65} 50%{transform:scale(1.12);opacity:1} }
+@keyframes rb-hint-glow { 0%,100%{opacity:.65;text-shadow:0 0 0 transparent} 50%{opacity:1;text-shadow:0 0 14px rgba(238,199,115,.65)} }
+@keyframes rb-message-reveal { from{opacity:0;transform:translateY(18px) scale(.97);filter:blur(4px)} to{opacity:1;transform:translateY(0) scale(1);filter:blur(0)} }
+@keyframes rb-button-reveal { from{opacity:0;transform:translateY(12px)} to{opacity:1;transform:translateY(0)} }
+@keyframes rb-spin { to{transform:rotate(360deg)} }
+@keyframes rb-shadow { 0%,100%{transform:scale(1);opacity:.9} 50%{transform:scale(.8);opacity:.6} }
+@keyframes rb-float { 0%,100%{transform:translateY(0)} 50%{transform:translateY(-13px)} }
+@keyframes rb-rot { from{transform:rotateX(-22deg) rotateY(0deg)} to{transform:rotateX(-22deg) rotateY(360deg)} }
+@keyframes rb-cake-arrive { from{opacity:0;transform:translateY(40px) scale(.94)} to{opacity:1;transform:none} }
+@keyframes rb-glow { from{transform:scale(.96)} to{transform:scale(1.04)} }
+@keyframes rb-flick { 0%{transform:scaleY(1) skewX(-3deg)} 50%{transform:scaleY(1.1) skewX(2deg)} 100%{transform:scaleY(.93) skewX(-1deg)} }
+@keyframes rb-smoke { 0%{opacity:0;transform:translate(0,0) scale(.5)} 14%{opacity:.65} 45%{transform:translate(calc(var(--dx) * .35),-48px) scale(1.5)} 100%{opacity:0;transform:translate(var(--dx),-118px) scale(3.4)} }
+@keyframes rb-wind { 0%{opacity:0;transform:translateX(0)} 20%{opacity:.9} 100%{opacity:0;transform:translateX(560px)} }
+@keyframes rb-paper { from{opacity:0;transform:translateY(28px) rotateX(-18deg) scale(.96)} to{opacity:1;transform:none} }
+@keyframes rb-unfold { 0%{transform:rotateX(180deg);visibility:visible} 100%{transform:rotateX(0deg);visibility:visible} }
+@keyframes rb-shine { 0%{left:-60%;opacity:1} 100%{left:130%;opacity:1} }
+
+@media (max-width:620px) {
+  #rayhan-birthday  { min-height:680px; padding:17px 13px 25px; border-radius:16px; }
+  #rayhan-birthday:before { inset:8px; border-radius:11px; } #rayhan-birthday:after { inset:14px; }
+  #rayhan-birthday  .rb-hero { padding:43px 4px 38px; }
+  #rayhan-birthday  .rb-intro { font-size:13px; }
+  #rayhan-birthday  .rb-progress { gap:1px; margin-bottom:25px; }
+  #rayhan-birthday  .rb-progress li { gap:5px; font-size:8px; letter-spacing:.06em; }
+  #rayhan-birthday  .rb-progress li:not(:last-child):after { margin:0 5px; }
+  #rayhan-birthday  .rb-progress .rb-step-dot { flex-basis:22px; width:22px; height:22px; }
+  #rayhan-birthday  .ck-w { transform:scale(.9); transform-origin:50% 0; margin-bottom:-10px; }
+  #rayhan-birthday  .rb-lp p { font-size:15px; }
+  #rayhan-birthday  .rb-kicker { letter-spacing:.22em; }
+}
+@media (prefers-reduced-motion:reduce) {
+  #rayhan-birthday  *, #rayhan-birthday  *:before, #rayhan-birthday  *:after { animation-duration:.01ms !important; animation-delay:0s !important; animation-iteration-count:1 !important; scroll-behavior:auto !important; transition-duration:.01ms !important; transition-delay:0s !important; }
+}
+</style>
+
+<div id="rayhan-birthday" role="main" aria-label="Birthday surprise for Rayhanul Islam" data-name="Rayhanul Islam">
+  <div class="rb-atmosphere" aria-hidden="true"><span class="rb-orb one"></span><span class="rb-orb two"></span><span class="rb-starfield"></span></div>
+  <div class="rb-pattern" aria-hidden="true"></div>
+  <span class="rb-corner lt" aria-hidden="true"></span><span class="rb-corner rt" aria-hidden="true"></span><span class="rb-corner lb" aria-hidden="true"></span><span class="rb-corner rb" aria-hidden="true"></span>
+  <canvas class="rb-cv" id="rb-cv" aria-hidden="true"></canvas>
+
+  <section class="rb-hero" id="rb-hero">
+    <div class="rb-kicker">A little celebration made for you</div>
+    <div class="rb-ornament" aria-hidden="true"><span>✧</span></div>
+    <svg class="rb-crown" viewBox="0 0 100 75" fill="none" aria-hidden="true"><path d="M12 56L5 17L29 37L49 7L70 37L95 16L86 56H12Z" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/><path d="M15 64H84M18 56H81" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><circle cx="5" cy="15" r="4" fill="currentColor"/><circle cx="49" cy="7" r="4" fill="currentColor"/><circle cx="95" cy="14" r="4" fill="currentColor"/></svg>
+    <div class="rb-kicker">Today is your day</div>
+    <h1 class="rb-title">Happy Birthday</h1>
+    <h2 class="rb-name">Rayhanul Islam</h2>
+    <p class="rb-intro">A little surprise has been prepared just for you. Take a moment, enjoy every step, and make a beautiful wish. May your day be full of happiness and unforgettable memories.</p>
+    <button class="rb-button" type="button" id="rb-open-surprise" data-focus="1">&#10022; <span>Open Your Surprise</span> &#10022;</button>
+  </section>
+
+  <section class="rb-surprise rb-hidden" id="rb-surprise" aria-live="polite">
+    <div class="rb-kicker">Rayhanul's birthday celebration</div>
+    <div class="rb-ornament" aria-hidden="true"><span>✧</span></div>
+    <h2 class="rb-mini-title">Your Special Moments</h2>
+    <p class="rb-subtitle">One little surprise at a time. Enjoy the magic! &#10024;</p>
+    <ol class="rb-progress" aria-label="Birthday surprise progress">
+      <li class="active" id="rb-progress-gift"><span class="rb-step-dot">1</span><span>Gift</span></li>
+      <li id="rb-progress-cake"><span class="rb-step-dot">2</span><span>Wish</span></li>
+      <li id="rb-progress-letter"><span class="rb-step-dot">3</span><span>Letter</span></li>
+    </ol>
+
+    <!-- STEP 1: Gift -->
+    <div class="rb-stage" id="rb-gift-step">
+      <span class="rb-stage-label">Step 01 &#183; A gift for you</span>
+      <h2 class="rb-mini-title">A Gift Just for You</h2>
+      <p class="rb-copy">Every birthday deserves a little magic. There is something waiting inside this box&#8230;</p>
+      <div class="rb-gift-scene">
+        <button type="button" class="rb-gift" id="rb-gift" aria-label="Open the virtual birthday gift" data-focus="1">
+          <span class="g3"><span class="g3-glow"></span><span class="g3-halo"></span><span class="g3-halo g3-halo2"></span><span class="g3-shadow"></span><span class="g3-float"><span class="g3-cube"><span class="g3-body"><span class="gf gb a rbn"></span><span class="gf gb b rbn"></span><span class="gf gb c rbn"></span><span class="gf gb d rbn"></span><span class="gf gb e"></span></span><span class="g3-lid"><span class="gf gl a rbn"></span><span class="gf gl b rbn"></span><span class="gf gl c rbn"></span><span class="gf gl d rbn"></span><span class="gf gl e"><span class="bw l"></span><span class="bw r"></span><span class="kn"></span></span></span></span></span><span class="g3-beam"></span></span>
+        </button>
+      </div>
+      <div class="rb-gift-hint" id="rb-gift-hint">&#10022; Tap the gift box to open &#10022;</div>
+      <div class="rb-gift-message rb-hidden" id="rb-gift-message">
+        <span class="rb-gift-message-star" aria-hidden="true">✦</span>
+        <strong>A little surprise for a great friend 🎁</strong>
+        <p>May Allah fill your life with barakah, genuine happiness, and countless reasons to smile. Keep believing in yourself, your best chapters are still ahead!</p>
+      </div>
+      <div class="rb-next-wrap rb-hidden" id="rb-gift-next-wrap">
+        <button class="rb-button" type="button" id="rb-to-cake">Continue to Your Birthday Wish <span>&#10140;</span></button>
+      </div>
+    </div>
+
+    <!-- STEP 2: Cake -->
+    <div class="rb-stage rb-hidden" id="rb-cake-step">
+      <span class="rb-stage-label">Step 02 &#183; Make a wish</span>
+      <h2 class="rb-mini-title">A Wish Just for You &#127874;</h2>
+      <p class="rb-copy">Take a quiet moment to make a sincere dua, then tap the button to blow out your candles.</p>
+      <div class="ck-w"><div class="ck" id="rb-ck">
+        <div class="ck-glow"></div><div class="ck-plate"></div>
+        <div class="ck-b"><span class="ck-drip"></span><span class="ck-pearls"></span></div>
+        <div class="ck-t"><span class="ck-drip"></span><span class="ck-pearls"></span></div>
+        <span class="brr" style="left:77px;bottom:135px"></span><span class="brr" style="left:103px;bottom:130px"></span><span class="brr" style="left:133px;bottom:128px"></span><span class="brr" style="left:163px;bottom:130px"></span><span class="brr" style="left:189px;bottom:135px"></span>
+        <span class="cd c1" style="left:96px"><span class="fl"><i></i></span></span><span class="cd c2" style="left:136px"><span class="fl"><i></i></span></span><span class="cd c3" style="left:176px"><span class="fl"><i></i></span></span>
+        <div class="rb-wind" id="rb-wind"><i></i><i></i><i></i><i></i><i></i></div>
+      </div></div>
+      <button class="rb-button" type="button" id="rb-blow" data-focus="1" disabled><span class="rb-button-sparkle" aria-hidden="true">✧</span><span>Blow Out the Candles</span><span class="rb-button-sparkle" aria-hidden="true">✧</span></button>
+      <p class="rb-wish-text rb-hidden" id="rb-wish-text">Alhamdulillah! May Allah accept your heartfelt duas and bless your days ahead with khayr, barakah, and peace. Ameen. ✨</p>
+    </div>
+
+    <!-- STEP 3: Letter + downloadable card -->
+    <div class="rb-stage rb-hidden" id="rb-letter-step">
+      <span class="rb-stage-label">Step 03 &#183; A message from your friend</span>
+      <h2 class="rb-mini-title">One Last Surprise &#128140;</h2>
+      <p class="rb-copy">A few words from me, especially for your special day.</p>
+
+      <div class="rb-lt" id="rb-lt"><div class="rb-lp rb-l1"><span class="rb-shn"></span></div><div class="rb-lp rb-l2"><span class="rb-shn"></span></div><div class="rb-lp rb-l3"><span class="rb-shn"></span></div></div>
+
+      <!-- Card text lives here. Edit these lines and the card (and the download) will follow. -->
+      <div class="rb-hidden" id="rb-src" aria-hidden="true">
+        <p class="rb-dear">Assalamu Alaikum wa Rahmatullahi wa Barakatuh, Rayhanul,</p>
+        <p>Barakallahu fi umrik, brother. May Allah bless you with strong iman, good health, halal rizq, beneficial knowledge, and a heart filled with peace.</p>
+        <p>May Allah guide your steps, ease your difficulties, protect you from harm, and place barakah in your time and efforts. Thank you for being a genuine friend.</p>
+        <p class="rb-dua">I pray that Allah accepts your good deeds, forgives your shortcomings, answers your sincere duas, and grants you what is best in this dunya and the akhirah. Ameen.</p>
+        <span id="rb-signtxt">Your Friend</span>
+      </div>
+
+      <div class="rb-actions rb-hidden" id="rb-actions">
+        <p class="rb-copy">This is your finished birthday card. The Download button saves this exact card as a high-resolution PNG, ready to keep or share.</p>
+        <div class="rb-btnrow">
+          <button class="rb-button" type="button" id="rb-download">&#11015; Download Birthday Card</button>
+          <button class="rb-button rb-ghost rb-hidden" type="button" id="rb-share">Share Card</button>
+        </div>
+      </div>
+
+      <div class="rb-endmark" aria-hidden="true">✦ ✧ ✦</div>
+      <div class="rb-footer">Made with good wishes &#183; Happy Birthday, Rayhanul</div>
+      <button class="rb-replay" type="button" id="rb-replay">&#8635; Experience the surprise again</button>
+    </div>
+  </section>
+</div>
+
+<script>
+/*<![CDATA[*/
+(function(){
+var root=document.getElementById('rayhan-birthday');
+if(!root||root.getAttribute('data-ready')==='yes'){return;}
+root.setAttribute('data-ready','yes');
+function $(s,c){return (c||root).querySelector(s);}
+function $$(s,c){return Array.prototype.slice.call((c||root).querySelectorAll(s));}
+var reduce=window.matchMedia?matchMedia('(prefers-reduced-motion: reduce)').matches:false;
+var timers=[],intervals=[];
+function later(fn,ms){var t=setTimeout(fn,ms);timers.push(t);return t;}
+function clearAll(){timers.forEach(clearTimeout);intervals.forEach(clearInterval);timers=[];intervals=[];}
+function rel(el,fx,fy){var a=el.getBoundingClientRect(),r=root.getBoundingClientRect();return {x:a.left-r.left+a.width*fx,y:a.top-r.top+a.height*fy};}
+function scrollToStage(el){
+  if(!el){return;}
+  later(function(){var top=el.getBoundingClientRect().top+window.pageYOffset-28;window.scrollTo({top:top,behavior:reduce?'auto':'smooth'});},120);
+}
+
+/* ---------- golden particle canvas ---------- */
+var cv=$('#rb-cv'),cx=cv.getContext('2d'),P=[],W=0,H=0,dpr=1,onScreen=true,raf=0;
+var GOLD=['#f6e2a8','#e0b862','#ffd98a','#fff3c9','#c9974a'],MIX=GOLD.concat(['#fff7e6','#d9b66b','#ffffff']);
+function size(){
+  var r=root.getBoundingClientRect();dpr=Math.min(window.devicePixelRatio||1,2);
+  var w=Math.round(r.width),h=Math.round(r.height);
+  if(w!==W||h!==H){W=w;H=h;cv.width=Math.round(w*dpr);cv.height=Math.round(h*dpr);cv.style.width=w+'px';cv.style.height=h+'px';}
+}
+function newDust(rand){
+  return {t:'d',x:Math.random()*(W||600),y:rand?Math.random()*(H||700):(H||700)+10,vx:(Math.random()-.5)*.15,vy:-.12-Math.random()*.25,s:.8+Math.random()*1.6,ph:Math.random()*6.28,a:.25+Math.random()*.45,c:GOLD[Math.floor(Math.random()*GOLD.length)]};
+}
+function burst(x,y,n,o){
+  if(reduce){return;}
+  o=o||{};
+  var sp=o.speed||7,cone=(o.cone===undefined)?6.28:o.cone,dir=(o.dir===undefined)?-1.57:o.dir,pal=o.mix?MIX:GOLD;
+  for(var i=0;i<n;i++){
+    var a=dir+(Math.random()-.5)*cone,v=sp*(.35+Math.random()*.9);
+    P.push({t:(o.conf&&Math.random()<.55)?'c':'s',x:x+(Math.random()-.5)*(o.w||0),y:y,vx:Math.cos(a)*v,vy:Math.sin(a)*v,g:o.g||.11,life:1,dec:.007+Math.random()*.012,s:1.2+Math.random()*2.6,w:5+Math.random()*5,h:3+Math.random()*4,r:Math.random()*6,vr:(Math.random()-.5)*.35,c:pal[Math.floor(Math.random()*pal.length)]});
+  }
+  kick();
+}
+function loop(){
+  raf=0;
+  if(!onScreen||document.hidden){return;}
+  size();
+  cx.setTransform(dpr,0,0,dpr,0,0);cx.clearRect(0,0,W,H);
+  var t=Date.now()/1000,keep=[];
+  for(var i=0;i<P.length;i++){
+    var p=P[i];
+    if(p.t==='d'){
+      p.x+=p.vx+Math.sin(t+p.ph)*.15;p.y+=p.vy;
+      if(p.y<-10){p.y=H+10;p.x=Math.random()*W;}
+      if(p.x<-10){p.x=W+10;}
+      if(p.x>W+10){p.x=-10;}
+      cx.globalCompositeOperation='lighter';cx.globalAlpha=p.a*(.55+.45*Math.sin(t*2+p.ph));
+      cx.fillStyle=p.c;cx.beginPath();cx.arc(p.x,p.y,p.s,0,6.283);cx.fill();
+      keep.push(p);continue;
+    }
+    if(p.t==='c'){p.vx*=.97;p.vy*=.965;}else{p.vx*=.992;}
+    p.vy+=p.g;p.x+=p.vx;p.y+=p.vy;p.life-=p.dec;
+    if(p.life<=0||p.y>H+20){continue;}
+    cx.globalAlpha=Math.min(1,p.life*1.4);
+    if(p.t==='s'){
+      cx.globalCompositeOperation='lighter';cx.fillStyle=p.c;cx.beginPath();cx.arc(p.x,p.y,p.s*(.5+p.life*.7),0,6.283);cx.fill();
+    }else{
+      p.r+=p.vr;cx.globalCompositeOperation='source-over';cx.save();cx.translate(p.x,p.y);cx.rotate(p.r);cx.fillStyle=p.c;
+      cx.fillRect(-p.w/2,-p.h/2,p.w,p.h*Math.abs(Math.cos(p.r*1.3))+1);cx.restore();
+    }
+    keep.push(p);
+  }
+  P=keep;cx.globalAlpha=1;cx.globalCompositeOperation='source-over';
+  if(P.length){raf=requestAnimationFrame(loop);}
+}
+function kick(){if(!raf){raf=requestAnimationFrame(loop);}}
+function rain(n){burst(W/2,-10,n,{w:W,speed:1.6,cone:1,dir:1.57,g:.06,conf:true,mix:true});}
+if(!reduce){size();for(var d=0;d<34;d++){P.push(newDust(true));}kick();}
+if('IntersectionObserver' in window){new IntersectionObserver(function(e){onScreen=e[0].isIntersecting;if(onScreen){kick();}}).observe(root);}
+document.addEventListener('visibilitychange',kick);
+
+/* ---------- stage control ---------- */
+var hero=$('#rb-hero'),surprise=$('#rb-surprise'),giftStep=$('#rb-gift-step'),cakeStep=$('#rb-cake-step'),letterStep=$('#rb-letter-step');
+var steps=[giftStep,cakeStep,letterStep],enter={};
+function setProgress(active){
+  ['#rb-progress-gift','#rb-progress-cake','#rb-progress-letter'].forEach(function(sel,index){
+    var item=$(sel);if(!item){return;}
+    item.classList.toggle('active',index===active);item.classList.toggle('done',index<active);
+    var dot=$('.rb-step-dot',item);if(dot){dot.textContent=(index<active)?'\u2713':String(index+1);}
+  });
+}
+function show(n){
+  hero.classList.toggle('rb-hidden',n>0);
+  surprise.classList.toggle('rb-hidden',n===0);
+  steps.forEach(function(s,i){s.classList.toggle('rb-hidden',i!==n-1);});
+  if(n>0){setProgress(n-1);}
+  if(enter[n]){enter[n]();}
+  later(function(){var f=$('[data-focus]',n>0?steps[n-1]:hero);if(f&&!f.disabled){try{f.focus({preventScroll:true});}catch(e){}}},150);
+}
+
+$('#rb-open-surprise').addEventListener('click',function(){
+  var b=this;if(b.disabled){return;}
+  b.disabled=true;hero.classList.add('rb-exit');
+  later(function(){
+    hero.classList.remove('rb-exit');b.disabled=false;
+    show(1);rain(80);
+    scrollToStage(surprise);
+  },420);
+});
+
+/* ---------- step 1: gift ---------- */
+var gift=$('#rb-gift'),giftHint=$('#rb-gift-hint'),giftMessage=$('#rb-gift-message'),giftNext=$('#rb-gift-next-wrap'),opened=false;
+function resetGift(){
+  opened=false;gift.classList.remove('opened');gift.setAttribute('aria-label','Open the virtual birthday gift');
+  giftHint.textContent='\u2726 Tap the gift box to open \u2726';giftHint.classList.remove('rb-hidden');
+  giftMessage.classList.add('rb-hidden');giftNext.classList.add('rb-hidden');
+}
+enter[1]=function(){
+  resetGift();
+  later(function(){var m=rel($('.g3',giftStep),.5,.55);burst(m.x,m.y,26,{speed:3.2,g:.02});},500);
+};
+gift.addEventListener('click',function(){
+  if(opened){return;}
+  opened=true;gift.classList.add('opened');gift.setAttribute('aria-label','Gift opened');
+  giftHint.textContent='\u2728 YOUR SURPRISE IS UNLOCKED \u2728';
+  var m=rel($('.g3',giftStep),.5,.5);
+  burst(m.x,m.y,90,{speed:8,cone:2.4,g:.1});
+  later(function(){burst(m.x,m.y,70,{speed:6,cone:3.4,g:.09});},260);
+  later(function(){burst(m.x,m.y,40,{speed:4,cone:4.5,g:.05});},700);
+  later(function(){
+    giftMessage.classList.remove('rb-hidden');giftNext.classList.remove('rb-hidden');
+    rain(46);
+    later(function(){scrollToStage(giftMessage);},240);
+  },1000);
+});
+$('#rb-to-cake').addEventListener('click',function(){show(2);scrollToStage(surprise);});
+
+/* ---------- step 2: cake ---------- */
+var ck=$('#rb-ck'),candles=$$('.cd',ck),blowBtn=$('#rb-blow'),wind=$('#rb-wind'),wish=$('#rb-wish-text'),blown=false;
+function setBlowButton(label,decorated){
+  if(decorated){blowBtn.innerHTML='<span class="rb-button-sparkle" aria-hidden="true">✧</span><span>'+label+'</span><span class="rb-button-sparkle" aria-hidden="true">✧</span>'; }
+  else{blowBtn.textContent=label;}
+}
+function resetCake(){
+  blown=false;ck.classList.remove('lit');ck.classList.remove('blown');wind.classList.remove('go');
+  candles.forEach(function(c){c.classList.remove('lit');c.classList.remove('bend');c.classList.remove('out');$$('.smk',c).forEach(function(s){if(s.parentNode){s.parentNode.removeChild(s);}});});
+  blowBtn.disabled=true;setBlowButton('Blow Out the Candles',true);wish.classList.add('rb-hidden');
+}
+enter[2]=function(){
+  resetCake();
+  candles.forEach(function(c,i){
+    later(function(){c.classList.add('lit');ck.classList.add('lit');var m=rel(c,.5,0);burst(m.x,m.y,10,{speed:2.4,g:.02});},1000+i*420);
+  });
+  later(function(){blowBtn.disabled=false;try{blowBtn.focus({preventScroll:true});}catch(e){}},1000+candles.length*420);
+};
+function smoke(c){
+  for(var k=0;k<4;k++){
+    var s=document.createElement('span');s.className='smk';
+    s.style.setProperty('--dx',(26+Math.random()*58)+'px');
+    s.style.animationDelay=(k*.2)+'s';
+    var z=10+Math.random()*8;s.style.width=z+'px';s.style.height=z+'px';s.style.marginLeft=(-z/2)+'px';
+    s.addEventListener('animationend',function(e){if(e.target.parentNode){e.target.parentNode.removeChild(e.target);}});
+    c.appendChild(s);
+  }
+}
+function blow(){
+  if(blown||blowBtn.disabled){return;}
+  blown=true;blowBtn.disabled=true;
+  setBlowButton('Making your dua…',false);
+  wind.classList.add('go');
+  candles.forEach(function(c,i){
+    later(function(){c.classList.add('bend');},300+i*150);
+    later(function(){c.classList.add('out');smoke(c);},950+i*180);
+  });
+  later(function(){ck.classList.add('blown');wish.classList.remove('rb-hidden');setBlowButton('May Allah Accept Your Dua',false);rain(60);},1600);
+  later(function(){show(3);scrollToStage(surprise);},4700);
+}
+blowBtn.addEventListener('click',blow);
+ck.addEventListener('click',blow);
+
+/* ---------- step 3: the card unfolds, and the SAME card downloads ---------- */
+var SERIF='Georgia, "Times New Roman", serif';
+var ARAB='"Amiri","Noto Naskh Arabic","Traditional Arabic","Geeza Pro","Segoe UI",Arial,serif';
+var BISMILLAH='\u0628\u0633\u0645 \u0627\u0644\u0644\u0647 \u0627\u0644\u0631\u062d\u0645\u0646 \u0627\u0644\u0631\u062d\u064a\u0645';
+var BARAKA='\u0628\u0627\u0631\u0643 \u0627\u0644\u0644\u0647 \u0641\u064a \u0639\u0645\u0631\u0643';
+var lt=$('#rb-lt'),actions=$('#rb-actions'),ltHTML=lt.innerHTML,cardBlob=null,cardURL='';
+function star8f(g,x,y,r,color){
+  g.save();g.fillStyle=color;g.beginPath();
+  for(var k=0;k<16;k++){var rr=(k%2===0)?r:r*.62,a=k*Math.PI/8-Math.PI/2;var px=x+Math.cos(a)*rr,py=y+Math.sin(a)*rr;if(k===0){g.moveTo(px,py);}else{g.lineTo(px,py);}}
+  g.closePath();g.fill();g.restore();
+}
+function star8s(g,x,y,r,color,lw){
+  g.save();g.translate(x,y);g.strokeStyle=color;g.lineWidth=lw||1.2;
+  for(var k=0;k<2;k++){g.save();g.rotate(k*Math.PI/4);g.strokeRect(-r*.7071,-r*.7071,r*1.4142,r*1.4142);g.restore();}
+  g.restore();
+}
+function star5(g,x,y,r,color){
+  g.save();g.fillStyle=color;g.beginPath();
+  for(var k=0;k<10;k++){var rr=(k%2===0)?r:r*.42,a=k*Math.PI/5-Math.PI/2;var px=x+Math.cos(a)*rr,py=y+Math.sin(a)*rr;if(k===0){g.moveTo(px,py);}else{g.lineTo(px,py);}}
+  g.closePath();g.fill();g.restore();
+}
+function crescent(g,x,y,r,color){
+  g.save();g.fillStyle=color;g.beginPath();
+  g.arc(x,y,r,0,6.283);
+  g.moveTo(x+r*.38+r*.8,y-r*.1);g.arc(x+r*.38,y-r*.1,r*.8,0,6.283);
+  g.fill('evenodd');g.restore();
+  star5(g,x+r*.66,y-r*.06,r*.3,color);
+}
+function heart(g,x,y,s){
+  g.save();
+  var gr=g.createLinearGradient(0,y-s,0,y+s);gr.addColorStop(0,'#ef5b5b');gr.addColorStop(1,'#b3141f');
+  g.fillStyle=gr;g.beginPath();
+  g.moveTo(x,y+s*.95);
+  g.bezierCurveTo(x-s*1.35,y+s*.1,x-s*.95,y-s*.95,x,y-s*.38);
+  g.bezierCurveTo(x+s*.95,y-s*.95,x+s*1.35,y+s*.1,x,y+s*.95);
+  g.fill();g.restore();
+}
+function rrect(g,x,y,w,h,r){
+  g.beginPath();g.moveTo(x+r,y);g.lineTo(x+w-r,y);g.quadraticCurveTo(x+w,y,x+w,y+r);g.lineTo(x+w,y+h-r);g.quadraticCurveTo(x+w,y+h,x+w-r,y+h);
+  g.lineTo(x+r,y+h);g.quadraticCurveTo(x,y+h,x,y+h-r);g.lineTo(x,y+r);g.quadraticCurveTo(x,y,x+r,y);g.closePath();
+}
+function wrapText(g,text,maxW){
+  var words=text.split(' '),lines=[],line='';
+  for(var i=0;i<words.length;i++){
+    var test=line?line+' '+words[i]:words[i];
+    if(g.measureText(test).width>maxW&&line){lines.push(line);line=words[i];}else{line=test;}
+  }
+  if(line){lines.push(line);}
+  return lines;
+}
+function layoutText(g,items,fs,maxW){
+  var out=[],h=0,lh=Math.round(fs*1.5),gap=Math.round(fs*.55);
+  items.forEach(function(it){
+    g.font=(it.i?'italic ':'')+fs+'px '+SERIF;
+    var ls=wrapText(g,it.t,maxW-(it.box?70:0)),bh=ls.length*lh+(it.box?40:0);
+    out.push({it:it,ls:ls,h:bh});h+=bh+gap;
+  });
+  return {out:out,h:h-gap,lh:lh,gap:gap};
+}
+function makeCard(){
+  var NAME=root.getAttribute('data-name')||'Rayhanul Islam';
+  var c=document.createElement('canvas'),Wc=1080,Hc=1350;c.width=Wc;c.height=Hc;
+  var g=c.getContext('2d');
+  /* background */
+  var bg=g.createLinearGradient(0,0,Wc,Hc);bg.addColorStop(0,'#0a0a0a');bg.addColorStop(.5,'#1a170f');bg.addColorStop(1,'#080808');g.fillStyle=bg;g.fillRect(0,0,Wc,Hc);
+  var r1=g.createRadialGradient(Wc/2,0,30,Wc/2,0,820);r1.addColorStop(0,'rgba(217,170,80,.42)');r1.addColorStop(1,'rgba(217,170,80,0)');g.fillStyle=r1;g.fillRect(0,0,Wc,Hc);
+  var r2=g.createRadialGradient(Wc*.05,Hc*.92,10,Wc*.05,Hc*.92,520);r2.addColorStop(0,'rgba(180,125,45,.22)');r2.addColorStop(1,'rgba(180,125,45,0)');g.fillStyle=r2;g.fillRect(0,0,Wc,Hc);
+  /* faint Islamic geometric pattern */
+  for(var gy=0;gy<Hc+90;gy+=90){for(var gx=0;gx<Wc+90;gx+=90){star8s(g,gx+((gy/90)%2?45:0),gy,30,'rgba(224,190,115,.06)',1.2);}}
+  var seed=11;function rnd(){seed=(seed*16807)%2147483647;return (seed-1)/2147483646;}
+  var cols=['#ffe7a3','#e9c77e','#fff1cc','#d9b66b'];
+  for(var i=0;i<170;i++){g.globalAlpha=.12+rnd()*.5;g.fillStyle=cols[i%4];g.beginPath();g.arc(rnd()*Wc,rnd()*Hc,.7+rnd()*1.7,0,6.283);g.fill();}
+  g.globalAlpha=1;
+  /* frames */
+  g.strokeStyle='rgba(224,190,115,.65)';g.lineWidth=2;rrect(g,26,26,Wc-52,Hc-52,26);g.stroke();
+  g.strokeStyle='rgba(224,190,115,.25)';g.lineWidth=1.5;rrect(g,46,46,Wc-92,Hc-92,18);g.stroke();
+  [[46,46],[Wc-46,46],[46,Hc-46],[Wc-46,Hc-46]].forEach(function(p){star8f(g,p[0],p[1],16,'#e9c77e');});
+  g.textAlign='center';g.textBaseline='alphabetic';
+  /* Bismillah */
+  var bgd=g.createLinearGradient(0,70,0,125);bgd.addColorStop(0,'#fff3c4');bgd.addColorStop(.55,'#e3bb68');bgd.addColorStop(1,'#b98635');
+  g.save();g.direction='rtl';g.textAlign='center';g.shadowColor='rgba(233,195,112,.45)';g.shadowBlur=24;g.fillStyle=bgd;g.font='700 60px '+ARAB;g.fillText(BISMILLAH,Wc/2,122);g.restore();
+  var dg=g.createLinearGradient(Wc/2-230,0,Wc/2+230,0);dg.addColorStop(0,'rgba(224,190,115,0)');dg.addColorStop(.5,'rgba(224,190,115,.9)');dg.addColorStop(1,'rgba(224,190,115,0)');
+  g.fillStyle=dg;g.fillRect(Wc/2-230,156,460,1.5);star8f(g,Wc/2,157,10,'#f6d98e');
+  /* title + name */
+  var title='Happy Birthday',tf=118;g.font='bold '+tf+'px '+SERIF;
+  while(g.measureText(title).width>900&&tf>60){tf-=2;g.font='bold '+tf+'px '+SERIF;}
+  var tg=g.createLinearGradient(0,272-tf*.8,0,272+tf*.12);tg.addColorStop(0,'#fff3c4');tg.addColorStop(.5,'#e3bb68');tg.addColorStop(1,'#b98635');
+  g.save();g.shadowColor='rgba(233,195,112,.4)';g.shadowBlur=34;g.fillStyle=tg;g.fillText(title,Wc/2,272);g.restore();
+  var nf=58;g.font='600 '+nf+'px '+SERIF;
+  while(g.measureText(NAME).width>860&&nf>30){nf-=2;g.font='600 '+nf+'px '+SERIF;}
+  g.fillStyle='#fffaf0';g.fillText(NAME,Wc/2,348);
+  g.direction='rtl';g.fillStyle='#e9c77e';g.font='400 48px '+ARAB;g.fillText(BARAKA,Wc/2,410);g.direction='ltr';
+  /* parchment card */
+  var px=86,py=438,pw=Wc-172,ph=792;
+  g.save();g.shadowColor='rgba(0,0,0,.6)';g.shadowBlur=50;g.shadowOffsetY=18;
+  var pg=g.createLinearGradient(px,py,px+pw,py+ph);pg.addColorStop(0,'#fff8e8');pg.addColorStop(.5,'#f3e2bb');pg.addColorStop(1,'#e7ce9b');
+  g.fillStyle=pg;rrect(g,px,py,pw,ph,10);g.fill();g.restore();
+  g.save();rrect(g,px,py,pw,ph,10);g.clip();
+  for(var qy=py-20;qy<py+ph+80;qy+=80){for(var qx=px-20;qx<px+pw+80;qx+=80){star8s(g,qx+((Math.round((qy-py)/80))%2?40:0),qy,24,'rgba(141,100,40,.08)',1.2);}}
+  g.restore();
+  g.strokeStyle='#e4c37b';g.lineWidth=2;rrect(g,px,py,pw,ph,10);g.stroke();
+  g.strokeStyle='rgba(141,100,40,.4)';g.lineWidth=1.5;rrect(g,px+14,py+14,pw-28,ph-28,6);g.stroke();
+  [[px+14,py+14],[px+pw-14,py+14],[px+14,py+ph-14],[px+pw-14,py+ph-14]].forEach(function(p){star8f(g,p[0],p[1],11,'#a87932');});
+  [1/3,2/3].forEach(function(f){var y=py+ph*f;var fg=g.createLinearGradient(0,y-10,0,y+10);fg.addColorStop(0,'rgba(90,58,12,0)');fg.addColorStop(.5,'rgba(90,58,12,.10)');fg.addColorStop(1,'rgba(90,58,12,0)');g.fillStyle=fg;g.fillRect(px+2,y-10,pw-4,20);});
+  /* heading */
+  var hg=g.createLinearGradient(0,py+50,0,py+92);hg.addColorStop(0,'#c99a3c');hg.addColorStop(.6,'#7b5420');hg.addColorStop(1,'#a87932');
+  g.textAlign='center';g.font='bold 44px '+SERIF;g.fillStyle=hg;g.fillText('A Birthday Dua For You',px+pw/2,py+90);
+  var rg=g.createLinearGradient(px+pw/2-120,0,px+pw/2+120,0);rg.addColorStop(0,'rgba(168,121,50,0)');rg.addColorStop(.5,'rgba(168,121,50,1)');rg.addColorStop(1,'rgba(168,121,50,0)');
+  g.fillStyle=rg;g.fillRect(px+pw/2-120,py+112,240,1.5);
+  /* body text, read from the hidden source block */
+  var items=$$('#rb-src p').map(function(e){
+    return {t:e.textContent.replace(/\s+/g,' ').trim(),i:(e.classList.contains('rb-dear')||e.classList.contains('rb-dua')),dear:e.classList.contains('rb-dear'),box:e.classList.contains('rb-dua')};
+  });
+  var textX=px+64,maxW=pw-128,top=py+142,avail=ph-142-132,fs=34,L=layoutText(g,items,fs,maxW);
+  while(L.h>avail&&fs>20){fs-=1;L=layoutText(g,items,fs,maxW);}
+  var y=top;g.textAlign='left';
+  L.out.forEach(function(o){
+    g.font=(o.it.i?'italic ':'')+fs+'px '+SERIF;
+    if(o.it.box){
+      g.fillStyle='rgba(184,134,53,.12)';rrect(g,textX,y,maxW,o.h,12);g.fill();
+      g.strokeStyle='rgba(168,121,50,.55)';g.lineWidth=1.5;rrect(g,textX,y,maxW,o.h,12);g.stroke();
+      g.fillStyle='#4a3516';g.textAlign='center';
+      o.ls.forEach(function(ln,k){g.fillText(ln,textX+maxW/2,y+20+L.lh*(k+.72));});
+      g.textAlign='left';
+    }else{
+      g.fillStyle=o.it.dear?'#7b5420':'#352716';
+      o.ls.forEach(function(ln,k){g.fillText(ln,textX,y+L.lh*(k+.72));});
+    }
+    y+=o.h+L.gap;
+  });
+  /* sign: Your Friend + heart */
+  var sign=($('#rb-signtxt').textContent||'Your Friend').trim();
+  g.font='italic 46px '+SERIF;g.fillStyle='#805a27';g.textAlign='left';
+  var sw=g.measureText(sign).width,hs=19,total=sw+16+hs*2.7,sx=px+pw-64-total,sy=py+ph-86;
+  g.fillText(sign,sx,sy);heart(g,sx+sw+16+hs*1.35,sy-14,hs);
+  /* wax seal with crescent and star */
+  var sxp=px+pw/2,syp=py+ph,sr=46;
+  g.save();g.shadowColor='rgba(0,0,0,.55)';g.shadowBlur=18;g.shadowOffsetY=6;
+  var sg=g.createRadialGradient(sxp-14,syp-16,4,sxp,syp,sr);sg.addColorStop(0,'#e0554a');sg.addColorStop(.55,'#a82e27');sg.addColorStop(1,'#5c1210');
+  g.fillStyle=sg;g.beginPath();g.arc(sxp,syp,sr,0,6.283);g.fill();g.restore();
+  g.strokeStyle='rgba(255,220,160,.45)';g.lineWidth=3;g.beginPath();g.arc(sxp,syp,sr-8,0,6.283);g.stroke();
+  crescent(g,sxp-8,syp,19,'#ffe7a3');
+  return c;
+}
+function fontsReady(cb){
+  var done=false;function go(){if(!done){done=true;cb();}}
+  try{
+    if(document.fonts&&document.fonts.load){
+      Promise.all([document.fonts.load('700 60px Amiri',BISMILLAH),document.fonts.load('400 48px Amiri',BARAKA)]).then(go,go);
+      later(go,1800);
+    }else{go();}
+  }catch(e){go();}
+}
+function resetLetter(){
+  if(cardURL){URL.revokeObjectURL(cardURL);cardURL='';}
+  cardBlob=null;
+  lt.className='rb-lt';lt.innerHTML=ltHTML;lt.style.height='0px';actions.classList.add('rb-hidden');
+}
+function celebrate(){
+  var a=rel(lt,.15,.1),b=rel(lt,.85,.1),c=rel(lt,.5,.05);
+  burst(a.x,a.y,70,{speed:9,cone:2.6,g:.12,conf:true,mix:true,dir:-1.2});
+  burst(b.x,b.y,70,{speed:9,cone:2.6,g:.12,conf:true,mix:true,dir:-1.95});
+  later(function(){burst(c.x,c.y,90,{speed:10,cone:3.2,g:.12,conf:true,mix:true});},350);
+  var n=0;
+  var iv=setInterval(function(){n++;rain(6);if(n>26){clearInterval(iv);}},180);
+  intervals.push(iv);
+}
+function playLetter(){
+  var l1=$('.rb-l1',lt),l2=$('.rb-l2',lt),l3=$('.rb-l3',lt);
+  var w=lt.clientWidth||520,H=Math.round(w*1.25),h1=Math.round(H*.3),h2=Math.round(H*.4),h3=H-h1-h2,bgs=w+'px '+H+'px';
+  [[l1,0,h1],[l2,h1,h2],[l3,h1+h2,h3]].forEach(function(a){
+    var e=a[0];e.style.height=a[2]+'px';e.style.backgroundImage='url("'+cardURL+'")';e.style.backgroundSize=bgs;e.style.backgroundPosition='0 -'+a[1]+'px';
+  });
+  lt.style.height=h1+'px';lt.classList.add('go');
+  later(function(){lt.style.height=(h1+h2)+'px';l2.classList.add('u');},1000);
+  later(function(){lt.style.height=(h1+h2+h3)+'px';l3.classList.add('u');},2250);
+  later(function(){
+    lt.classList.add('done');celebrate();
+    later(function(){actions.classList.remove('rb-hidden');},900);
+    later(function(){
+      var img=new Image();img.className='rb-cardimg';img.alt='Birthday card for Rayhanul';
+      img.onload=function(){lt.innerHTML='';lt.appendChild(img);lt.style.height='auto';};
+      img.src=cardURL;
+    },2400);
+  },3550);
+}
+enter[3]=function(){
+  resetLetter();
+  fontsReady(function(){
+    var canvas=makeCard();
+    if(canvas.toBlob){
+      canvas.toBlob(function(blob){
+        if(!blob){return;}
+        cardBlob=blob;cardURL=URL.createObjectURL(blob);
+        playLetter();
+      },'image/png');
+    }else{
+      cardURL=canvas.toDataURL('image/png');
+      var base64=cardURL.split(',')[1],binary=atob(base64),bytes=new Uint8Array(binary.length);
+      for(var bi=0;bi<binary.length;bi++){bytes[bi]=binary.charCodeAt(bi);}
+      cardBlob=new Blob([bytes],{type:'image/png'});
+      playLetter();
+    }
+  });
+};
+
+var shareBtn=$('#rb-share'),dlBtn=$('#rb-download');
+function fileName(){return 'Happy-Birthday-'+((root.getAttribute('data-name')||'Rayhanul').split(' ')[0])+'.png';}
+dlBtn.addEventListener('click',function(){
+  if(!cardBlob){return;}
+  var url=URL.createObjectURL(cardBlob),a=document.createElement('a');
+  a.href=url;a.download=fileName();document.body.appendChild(a);a.click();
+  setTimeout(function(){if(a.parentNode){a.parentNode.removeChild(a);}URL.revokeObjectURL(url);},2000);
+  var m=rel(dlBtn,.5,.5);burst(m.x,m.y,40,{speed:5,cone:3.6,g:.08});
+});
+try{
+  if(navigator.canShare&&navigator.share&&navigator.canShare({files:[new File(['x'],'a.png',{type:'image/png'})]})){shareBtn.classList.remove('rb-hidden');}
+}catch(e){}
+shareBtn.addEventListener('click',function(){
+  if(!cardBlob){return;}
+  var f=new File([cardBlob],fileName(),{type:'image/png'});
+  navigator.share({files:[f],title:'Happy Birthday',text:'Happy Birthday!'}).catch(function(){});
+});
+
+/* ---------- replay ---------- */
+$('#rb-replay').addEventListener('click',function(){
+  clearAll();resetGift();resetCake();resetLetter();show(1);scrollToStage(surprise);
+});
+})();
+/*]]>*/
+</script>
